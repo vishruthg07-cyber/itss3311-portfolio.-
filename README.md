@@ -1,2 +1,43 @@
 # itss3311-portfolio.
+
 Vishruth Gundkanahalli - Business Analytics and AI, The University of Texas at Dallas
+
+Python coursework from **ITSS 3311**. Each program runs from the terminal with `python3 <file>.py`.
+
+| Assignment | File | What it does | Concepts |
+|---|---|---|---|
+| A4 – Student Grade Book Lookup | [`grade_book_lookup.py`](grade_book_lookup.py) | Looks up a student's grades and reports average, highest, and sorted scores; offers to add a missing student | dictionaries, lists, `sum()`, `len()`, `max()`, `sorted()` |
+| A5 – Hero Builder Toolkit | [`hero_builder.py`](hero_builder.py) | Menu-driven RPG toolkit: create a hero, roll for damage, level up | functions, parameters, default parameters, return values |
+| A6 – Hero Builder Part 2 | [`hero_builder_part2.py`](hero_builder_part2.py) | Adds regex-validated input and saves/loads a hero to a text file | regex (`re`), file I/O, reusing A5 functions |
+
+---
+
+## A4 – Student Grade Book Lookup
+
+**Existing student**
+
+![Grade book lookup for an existing student](screenshots/grade_book_found.png)
+
+**Adding a new student**
+
+![Grade book adding a new student](screenshots/grade_book_added.png)
+
+## A5 – Hero Builder Toolkit
+
+Shows every menu option, including the default and custom parameter paths and an invalid choice.
+
+![Hero Builder full run](screenshots/hero_builder_run.png)
+
+## A6 – Hero Builder Part 2
+
+**First run: no save file yet.** Invalid name, ID, and email are each rejected by regex before the hero is saved.
+
+![Creating and saving a new hero](screenshots/hero_builder_part2_new_hero.png)
+
+**Second run: the saved hero is loaded from `hero_save.txt`.**
+
+![Loading the saved hero](screenshots/hero_builder_part2_load_hero.png)
+
+---
+
+*All screenshots are from actual runs of the programs in this repo.*
