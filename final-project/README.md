@@ -27,3 +27,5 @@ Type your name, press Enter to start, then type the number of a choice. Type `B`
 ## Discussion
 _TODO: 3-4 sentences in my own words answering this project's Career Map discussion prompt, tied to its real-world parallel._
 
+---------------------------------------
+"I used an AI assistant to help organize this repo and format the README."
