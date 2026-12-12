@@ -25,3 +25,4 @@ Type a name such as `Carlos`, `Emma`, or `Priya`, or a new name to add a student
 
 It matters whether a function changes the original data or works on a copy because you don't want to accidentally lose or change important information. In our grade book assignment, we used `sorted()` to display grades in order without changing the original list. In a real system like Canvas or Salesforce, changing the original records just to display them in a different order could cause incorrect information to be saved. Working with a copy keeps the original data safe while still allowing users to view it differently.
 
+"I used an AI assistant to help organize this repo and format the README."
