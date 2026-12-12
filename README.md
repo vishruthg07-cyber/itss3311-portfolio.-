@@ -11,7 +11,7 @@ Python coursework from **ITSS 3311**. Each program runs from the terminal with `
 | A6 – Hero Builder Part 2 | [`A_6_hero_builder_part2.py`](A_6_hero_builder_part2.py) | Adds regex-validated input and saves/loads a hero to a text file | regex (`re`), file I/O, reusing A5 functions |
 | Final Project – The Lost Lantern | [`final_project.py`](final_project.py) | Text adventure with branching story paths, seven endings, go-back and restart, and play-again | dictionaries, functions, loops, input validation, `assert` tests |
 
----
+
 
 ## A4 – Student Grade Book Lookup
 
@@ -39,6 +39,4 @@ Creates a hero with a custom role, rolls damage with a custom bonus, levels up w
 
 ![Loading the saved hero](screenshots/hero_builder_part2_load_hero.png)
 
----
 
-*All screenshots are from actual runs of the programs in this repo.*
