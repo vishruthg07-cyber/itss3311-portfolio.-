@@ -24,3 +24,5 @@ Choose `1`, `2`, or `3` from the menu, answer the prompts, and type `Q` to quit.
 
 Returning the hero is better because other parts of the program can reuse the result instead of only displaying it on the screen. In my Hero Builder, `create_hero`, `roll_damage`, and `level_up` all return their results, and the menu code decides what to do with them. Real software works the same way: a payment API like Stripe returns a result that the rest of the app can use. If a function only printed its answer, nothing else in the program could use it.
 
+-------------------------------------------
+"I used an AI assistant to help organize this repo and format the README."
