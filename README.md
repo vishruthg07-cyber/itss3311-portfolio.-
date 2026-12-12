@@ -24,17 +24,17 @@ Python coursework from **ITSS 3311**. Each program runs from the terminal with `
 
 ## A5 – Hero Builder Toolkit
 
-Shows every menu option, including the default and custom parameter paths and an invalid choice.
+Creates a hero with a custom role, rolls damage with a custom bonus, levels up with default and custom XP, then quits.
 
 ![Hero Builder full run](screenshots/hero_builder_run.png)
 
 ## A6 – Hero Builder Part 2
 
-**First run: no save file yet.** Invalid name, ID, and email are each rejected by regex before the hero is saved.
+**Creating a new hero.** The existing save is skipped, then an invalid name, ID, and email are each rejected by regex before the new hero is saved.
 
 ![Creating and saving a new hero](screenshots/hero_builder_part2_new_hero.png)
 
-**Second run: the saved hero is loaded from `hero_save.txt`.**
+**Next run: the saved hero is loaded from `hero_save.txt`.**
 
 ![Loading the saved hero](screenshots/hero_builder_part2_load_hero.png)
 
