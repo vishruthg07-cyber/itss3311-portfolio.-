@@ -23,7 +23,9 @@ Enter a name, ID, and email. Run it a second time to load the saved hero. The sa
 ![Loading the saved hero](screenshot_load_hero.png)
 
 ## Discussion
-_TODO: 3-4 sentences in my own words answering this project's Career Map discussion prompt, tied to its real-world parallel._
+**Prompt:** *How do companies manage data quality at scale inside a cloud data warehouse like Snowflake?*
+
+Companies check data before saving it because incorrect information, like invalid email addresses, can be difficult to find and clean up later. My Hero Builder Part 2 uses regex to reject a bad name, hero ID, or email before the hero is saved to a file. Tools like Mailchimp and HubSpot do the same thing at a much bigger scale by rejecting malformed addresses before they reach the database. Checking data at the start is much easier than fixing it after it has spread through a whole system.
 
 ## AI and outside code
-Claude (AI) helped organize this portfolio repo and write this README. The Python code is my own class work, and the screenshots are from my own runs of the program.
+Claude (AI) helped organize this portfolio repo, write this README, and expand my discussion answer from my notes. The Python code is my own class work, and the screenshots are from my own runs of the program.
