@@ -9,6 +9,7 @@ Python coursework from **ITSS 3311**. Each program runs from the terminal with `
 | A4 – Student Grade Book Lookup | [`grade_book_lookup.py`](grade_book_lookup.py) | Looks up a student's grades and reports average, highest, and sorted scores; offers to add a missing student | dictionaries, lists, `sum()`, `len()`, `max()`, `sorted()` |
 | A5 – Hero Builder Toolkit | [`hero_builder.py`](hero_builder.py) | Menu-driven RPG toolkit: create a hero, roll for damage, level up | functions, parameters, default parameters, return values |
 | A6 – Hero Builder Part 2 | [`hero_builder_part2.py`](hero_builder_part2.py) | Adds regex-validated input and saves/loads a hero to a text file | regex (`re`), file I/O, reusing A5 functions |
+| Final Project – The Lost Lantern | [`final_project.py`](final_project.py) | Text adventure with branching story paths, seven endings, go-back and restart, and play-again | dictionaries, functions, loops, input validation, `assert` tests |
 
 ---
 
