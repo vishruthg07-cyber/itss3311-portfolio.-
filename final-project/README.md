@@ -27,5 +27,3 @@ Type your name, press Enter to start, then type the number of a choice. Type `B`
 ## Discussion
 _TODO: 3-4 sentences in my own words answering this project's Career Map discussion prompt, tied to its real-world parallel._
 
-## AI and outside code
-Claude (AI) helped set up this portfolio folder and write this README. The screenshots are from my own runs of the program. The Python code is my own class work.
