@@ -1,42 +1,22 @@
-# itss3311-portfolio.
+# ITSS 3311 Portfolio
 
-Vishruth Gundkanahalli - Business Analytics and AI, The University of Texas at Dallas
+**Vishruth Gundkanahalli** · Business Analytics and AI, The University of Texas at Dallas
 
-Python coursework from **ITSS 3311**. Each program runs from the terminal with `python3 <file>.py`.
+Python projects from ITSS 3311. Each folder has the code, a screenshot of it running, and a README.
 
-| Assignment | File | What it does | Concepts |
-|---|---|---|---|
-| A4 – Student Grade Book Lookup | [`grade_book_lookup.py`](grade_book_lookup.py) | Looks up a student's grades and reports average, highest, and sorted scores; offers to add a missing student | dictionaries, lists, `sum()`, `len()`, `max()`, `sorted()` |
-| A5 – Hero Builder Toolkit | [`A_5_hero_builder.py`](A_5_hero_builder.py) | Menu-driven RPG toolkit: create a hero, roll for damage, level up | functions, parameters, default parameters, return values |
-| A6 – Hero Builder Part 2 | [`A_6_hero_builder_part2.py`](A_6_hero_builder_part2.py) | Adds regex-validated input and saves/loads a hero to a text file | regex (`re`), file I/O, reusing A5 functions |
-| Final Project – The Lost Lantern | [`final_project.py`](final_project.py) | Text adventure with branching story paths, seven endings, go-back and restart, and play-again | dictionaries, functions, loops, input validation, `assert` tests |
+## Projects
+| Project | Folder |
+|---|---|
+| A4 – Student Grade Book Lookup | [a4-grade-book](a4-grade-book) |
+| A5 – Hero Builder Toolkit | [a5-hero-builder](a5-hero-builder) |
+| A6 – Hero Builder Part 2 | [a6-hero-builder-part2](a6-hero-builder-part2) |
+| Final Project – The Lost Lantern | [final-project](final-project) |
 
+## Resume bullets
+- **A4 – Grade Book:** Built a Python grade book that looks up students in a dictionary and shows their average, highest score, and sorted grades.
+- **A5 – Hero Builder:** Built a Python game menu using reusable functions with default values to create heroes, roll damage, and level up.
+- **A6 – Hero Builder Part 2:** Added input checks with regex and file saving to the Hero Builder so it rejects bad names, IDs, and emails and remembers your hero.
+- **Final Project – The Lost Lantern:** Built a Python text adventure with 6 story scenes and 7 endings stored as dictionaries, using input validation, go-back and restart from a saved choice history, and assert tests that confirm every choice leads to a real scene or ending.
 
-
-## A4 – Student Grade Book Lookup
-
-**Existing student**
-
-![Grade book lookup for an existing student](screenshots/grade_book_found.png)
-
-**Adding a new student**
-
-![Grade book adding a new student](screenshots/grade_book_added.png)
-
-## A5 – Hero Builder Toolkit
-
-Creates a hero with a custom role, rolls damage with a custom bonus, levels up with default and custom XP, then quits.
-
-![Hero Builder full run](screenshots/hero_builder_run.png)
-
-## A6 – Hero Builder Part 2
-
-**Creating a new hero.** The existing save is skipped, then an invalid name, ID, and email are each rejected by regex before the new hero is saved.
-
-![Creating and saving a new hero](screenshots/hero_builder_part2_new_hero.png)
-
-**Next run: the saved hero is loaded from `hero_save.txt`.**
-
-![Loading the saved hero](screenshots/hero_builder_part2_load_hero.png)
-
-
+## Career Map
+The Legendary Weird Assignment surprised me the most because it allowed us to be creative and solve a challenge without having one specific correct answer.
